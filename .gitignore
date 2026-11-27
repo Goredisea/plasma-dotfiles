@@ -1,0 +1,5 @@
+# Evita subir credenciales o datos locales si se añaden más archivos en el futuro
+.env
+*.token
+hosts.yml
+kitty.conf.local

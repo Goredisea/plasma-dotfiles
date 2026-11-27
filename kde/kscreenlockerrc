@@ -1,0 +1,9 @@
+[Daemon]
+LockGrace=60
+Timeout=10
+
+[Greeter]
+WallpaperPlugin=org.kde.image
+
+[Greeter][Wallpaper][org.kde.image][General]
+Image=file:///home/coltx/Pictures/wallpapers/kawaii-cat-girl-3840x2160-26545.png
