@@ -1,0 +1,7 @@
+[Unit]
+Description=Sincroniza plasma-dotfiles con la configuración actual de KDE
+Documentation=file:%h/Projects/plasma-dotfiles/README.md
+
+[Service]
+Type=oneshot
+ExecStart=%h/Projects/plasma-dotfiles/Tools/autosync.sh
