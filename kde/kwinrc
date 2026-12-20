@@ -54,7 +54,7 @@ blurEnabled=false
 fadedesktopEnabled=true
 frozenappEnabled=false
 konveyor_effectEnabled=false
-konveyor_effect_1795636890Enabled=true
+konveyor_effect_1796857825Enabled=true
 krohnkiteEnabled=false
 mouseclickEnabled=true
 screenedgeEnabled=false
@@ -84,6 +84,10 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
+[Tiling][3e39fa40-9817-4e9b-be81-54b7c5f42d06][1bda3df9-61cb-44de-b011-957a50222ce5]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][3e39fa40-9817-4e9b-be81-54b7c5f42d06][1c7abf02-ab34-4e51-8a2d-27f13957094b]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
@@ -93,6 +97,10 @@ padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
 [Tiling][3e39fa40-9817-4e9b-be81-54b7c5f42d06][66012748-9246-40a3-838d-a600bacc4626]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][3e39fa40-9817-4e9b-be81-54b7c5f42d06][c3cd1708-31ba-4aaa-8108-21cc695a4abc]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
@@ -136,7 +144,15 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
+[Tiling][7e2f2cc9-b4af-4a8a-8cdd-35ed75f4d4a3][1bda3df9-61cb-44de-b011-957a50222ce5]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][7e2f2cc9-b4af-4a8a-8cdd-35ed75f4d4a3][66012748-9246-40a3-838d-a600bacc4626]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][7e2f2cc9-b4af-4a8a-8cdd-35ed75f4d4a3][c3cd1708-31ba-4aaa-8108-21cc695a4abc]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 

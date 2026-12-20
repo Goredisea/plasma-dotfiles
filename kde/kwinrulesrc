@@ -24,16 +24,36 @@ wmclassmatch=1
 
 [4389b74b-4eb4-4e54-b42a-696a7cc892fd]
 Description=Window settings for kitty
-opacityactive=80
+opacityactive=70
 opacityactiverule=2
-opacityinactive=80
+opacityinactive=70
 opacityinactiverule=2
 types=1
 wmclass=kitty
 wmclassmatch=1
 
+[7b3f1c2a-9d4e-4f61-8a2b-6c5e0f7d3a91]
+Description=Nekopara Vol. 1 - force fullscreen (stop window jumping)
+fullscreen=true
+fullscreenrule=3
+types=1
+wmclass=nekopara_vol1.exe
+wmclassmatch=1
+
 [General]
-Order=4389b74b-4eb4-4e54-b42a-696a7cc892fd,e09db5f6-ea90-45b9-aba1-dfaf4e04ff12,ad26bfe2-8cea-4eed-8808-0fb6a8c1a0d6,02e56bf8-0eed-4ba1-9cb0-02862b351583,f959e611-d0c3-4d6d-b791-056fa3cb6782,ede36b1d-bbb3-4564-abc8-840a9d7a3b8e,33285fcb-9d7c-4e0b-b34a-f9620b22d6a0,a0f3a487-2877-427a-b896-80f36870da93,7b3f1c2a-9d4e-4f61-8a2b-6c5e0f7d3a91
+Order=bffeca7f-9318-408d-8050-8955cdbc6fdb,4389b74b-4eb4-4e54-b42a-696a7cc892fd,e09db5f6-ea90-45b9-aba1-dfaf4e04ff12,ad26bfe2-8cea-4eed-8808-0fb6a8c1a0d6,02e56bf8-0eed-4ba1-9cb0-02862b351583,f959e611-d0c3-4d6d-b791-056fa3cb6782,ede36b1d-bbb3-4564-abc8-840a9d7a3b8e,33285fcb-9d7c-4e0b-b34a-f9620b22d6a0,a0f3a487-2877-427a-b896-80f36870da93,7b3f1c2a-9d4e-4f61-8a2b-6c5e0f7d3a91
+
+[a0f3a487-2877-427a-b896-80f36870da93]
+Description=Titlebar color for kitty (matches kitty background)
+decocolor=KittyBlack
+decocolorrule=2
+opacityactive=70
+opacityactiverule=2
+opacityinactive=70
+opacityinactiverule=2
+types=1
+wmclass=kitty
+wmclassmatch=1
 
 [ad26bfe2-8cea-4eed-8808-0fb6a8c1a0d6]
 Description=Window settings for Thunar
@@ -47,11 +67,23 @@ wmclass=thunar Thunar
 wmclasscomplete=true
 wmclassmatch=1
 
+[bffeca7f-9318-408d-8050-8955cdbc6fdb]
+Description=Window settings for com.microsoft.VSCode
+opacityactive=98
+opacityactiverule=2
+opacityinactive=98
+opacityinactiverule=2
+title=calculadora-rosa - Visual Studio Code
+types=1
+wmclass=code com.microsoft.VSCode
+wmclasscomplete=true
+wmclassmatch=1
+
 [e09db5f6-ea90-45b9-aba1-dfaf4e04ff12]
 Description=Window settings for kitty
-opacityactive=90
+opacityactive=70
 opacityactiverule=2
-opacityinactive=90
+opacityinactive=70
 opacityinactiverule=2
 title=OC | Instalar tema Makima SDDM con imagen …
 titlematch=1
@@ -81,20 +113,4 @@ title=Digital Clock Settings
 types=1
 wmclass=plasmashell org.kde.plasmashell
 wmclasscomplete=true
-wmclassmatch=1
-
-[a0f3a487-2877-427a-b896-80f36870da93]
-Description=Titlebar color for kitty (matches kitty background)
-decocolor=KittyBlack
-decocolorrule=2
-types=1
-wmclass=kitty
-wmclassmatch=1
-
-[7b3f1c2a-9d4e-4f61-8a2b-6c5e0f7d3a91]
-Description=Nekopara Vol. 1 - force fullscreen (stop window jumping)
-fullscreen=true
-fullscreenrule=3
-types=1
-wmclass=nekopara_vol1.exe
 wmclassmatch=1
