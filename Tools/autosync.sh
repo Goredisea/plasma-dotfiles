@@ -46,6 +46,7 @@ sync_konveyor() {
 sync_kitty() {
   copy_if_exists "$HOME/.local/share/color-schemes/KittyBlack.colors" \
                  "$repo/kitty/KittyBlack.colors"
+  copy_if_exists "$HOME/.config/kitty/kitty.conf" "$repo/kitty/kitty.conf"
 }
 
 sync_fastfetch() {

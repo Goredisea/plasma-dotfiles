@@ -40,7 +40,7 @@ los avisos del final. 😅
 | --- | --- |
 | `kde/` | `~/.config/` (KWin, Plasma, atajos, bloqueo de pantalla, notificaciones…) |
 | `konveyor/` | `~/.config/konveyor/` (tiling, gestos, reglas y atajos) |
-| `kitty/` | `~/.local/share/color-schemes/KittyBlack.colors` |
+| `kitty/` | `~/.local/share/color-schemes/KittyBlack.colors` y `~/.config/kitty/kitty.conf` |
 | `fastfetch/` | `~/.config/fastfetch/` (config + logo ASCII) |
 | `wallpapers/` | `~/Pictures/wallpapers/` (~75 MB) + `thumbs/` para la galería |
 
@@ -58,9 +58,9 @@ los avisos del final. 😅
 
 ### Nota sobre kitty
 
-`~/.config/kitty/` estaba vacío: no hay `kitty.conf` propio, así que kitty corre
-con sus valores por defecto. Lo único guardado aquí es el esquema de colores
-`KittyBlack.colors`. Si algún día aparece un `kitty.conf`, tiene su sitio en `kitty/`.
+En `kitty/` viven el esquema de colores `KittyBlack.colors` y `kitty.conf`, con
+fondo negro y la transparencia al 30 % aplicada a toda la ventana (barra de
+título incluida) mediante una regla de KWin.
 
 ## 🖼️ Galería de wallpapers
 
@@ -102,9 +102,10 @@ mkdir -p ~/.config/fastfetch/ascii
 cp fastfetch/config.jsonc ~/.config/fastfetch/
 cp fastfetch/ascii/logo.txt ~/.config/fastfetch/ascii/
 
-# Esquema de colores de kitty
-mkdir -p ~/.local/share/color-schemes
+# Esquema de colores y configuración de kitty
+mkdir -p ~/.local/share/color-schemes ~/.config/kitty
 cp kitty/KittyBlack.colors ~/.local/share/color-schemes/
+cp kitty/kitty.conf ~/.config/kitty/
 
 # Wallpapers
 mkdir -p ~/Pictures/wallpapers
